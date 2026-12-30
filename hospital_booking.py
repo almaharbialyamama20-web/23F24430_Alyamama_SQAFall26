@@ -15,11 +15,7 @@ for appointment in appointments:
         appointment[1] == appointment_date and
         appointment[2] == appointment_time):
         duplicate = True
-# Validate patient name before confirming the booking
-if patient_name.strip() == "":
-    print("Booking rejected: Patient name cannot be empty.")
-
-elif duplicate:
+if duplicate:
     print("Booking rejected: This appointment is already booked.")
 
 else:
